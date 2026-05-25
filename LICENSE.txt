@@ -1,7 +1,7 @@
 AAL (Assymertic Altruism License [sic]) v2 of 2026
 
 From here on, the software product will be referred to as "code", "software", or "programming".
-From here on, the Assymertic Altruism License [sic] (AAL) v0 will be referred to as "License".
+From here on, the Assymertic Altruism License [sic] (AAL) will be referred to as "License".
 From here on, Free software (not to be mistaken for no-cost software, see http://www.gnu.org/ for more info), will be referred to as "Free software", "Open source", or "Open code".
 From here on, crime or felonies or injustice (as defined by international law) will be referred to as "trespasses".
 Taking is defined as downloading, copying, or otherwise transmitting a version of this code, improving the program privately, then licensing it (or giving) it to other indviduals.
