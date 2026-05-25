@@ -1,4 +1,4 @@
-AAL (Assymertic Altruism License [sic]) v2 of 2026
+AAL (Assymertic Altruism License [sic]) v4 of 2026
 
 From here on, the software product will be referred to as "code", "software", or "programming".
 From here on, the Assymertic Altruism License [sic] (AAL) will be referred to as "License".
@@ -11,5 +11,5 @@ Advisory: By the author's discretion, they may be compelled to add below a claus
 
 Advisory: By the author's discretion, they may be compelled to add below a clause for using the current latest version of this AAL license
 
-Thy shalt not steal or copy code if these obligation are nay done. Thy shalt always open code. Thy shalt always (not obligated) give back. Thy shalt not take more thy give (if you take more code, you shall open it up and give it). Thy shalt not compell trespasses. Thy shalt nay cause trespasses nor libel. Thy shalt compell open code on a network. Thy author shalt nayt be lieble for any trespasses, trouthes, or problemes 
+Thy shalt not steal or copy code if these obligation are nay done. Thy shalt always open code. Thy shalt always (not obligated) give back. Thy shalt not take more thy give (if you take more code, you shall open it up and give it). Thy shalt not compell trespasses. Thy shalt compell open code on a network. Thy author shalt nayt be lieble for any trespasses, trouthes, or problemes 
 
