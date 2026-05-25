@@ -10,8 +10,8 @@ dP"  ,8P      Y8  dP"  ,8P      Y8  dP" "88P
 Yb,_,dP       `8b,Yb,_,dP       `8b,Yb,_,d88b,,_   
  "Y8P"         `Y8 "Y8P"         `Y8 "Y8P"  "Y88888
 
-	This is the AAL. A medieval semi-
-	copyleft license created by me.
+          This is the AAL. A medieval semi-
+          copyleft license created by me.
 
-	You can use this freely (under-
-	the conditions of the same license)
+          You can use this freely (under-
+          the conditions of the same license)
